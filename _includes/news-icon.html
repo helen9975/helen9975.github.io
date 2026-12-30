@@ -1,0 +1,25 @@
+<svg class="news-icon" width="22" height="22" viewBox="0 0 24 24" role="img" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+{% case include.type %}
+{% when 'award' %}
+<title>Award</title>
+<path d="M6 3H2v3q0 6 6 6m10-9h4v3q0 6-6 6M12 15v4m-5 2h10m-8 0 3-3 3 3"/>
+<path d="M6 3h12c0 8-2 12-6 12S6 11 6 3Z" fill="#ffc552"/>
+<path d="m12 5 1 2 2 .3-1.5 1.5.4 2.2-1.9-1-1.9 1 .4-2.2L9 7.3l2-.3Z" fill="#86500b" stroke="none"/>
+{% when 'release' %}
+<title>Project release</title>
+<path d="M9 9H6l-4 4 5 1m8 1v3l-4 4-1-5"/>
+<path d="m6.5 13.5 5-7Q15 2 22 2q0 7-4.5 10.5l-7 5Z" fill="currentColor" fill-opacity=".14"/>
+<circle cx="16" cy="8" r="2"/>
+<path d="m6 17-3 4 4-2" stroke="#d86b32"/>
+{% when 'paper' %}
+<title>Paper accepted</title>
+<path d="m3 21 4-13 9 9Z" fill="currentColor" fill-opacity=".18"/>
+<path d="m6 13 5 5m-1-10q3-3 0-6m6 12q3-3 6 0m-9-3 3-3M18 2v4m-2-2h4m0 5 1-1"/>
+{% when 'role' %}
+<title>New role</title>
+<rect x="2" y="7" width="20" height="14" rx="3" fill="currentColor" fill-opacity=".1"/>
+<path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0m-10 1v3"/>
+{% else %}
+<title>Update</title><circle cx="12" cy="12" r="4" fill="currentColor"/>
+{% endcase %}
+</svg>

@@ -1,0 +1,51 @@
+- date: December 2026
+  type: release
+  text: "Released [RoboCommons](https://robo-commons.github.io), an open, evolving evaluation harness that turns natural-language descriptions into verified, executable tasks for evaluating generalist robot policies."
+- date: November 2026
+  type: release
+  text: "We introduced [RoboColosseum](https://robocolosseum.ai/), a distributed framework for testing how well robot policies generalize across different robots, tasks, and real-world environments. [Read the paper](https://arxiv.org/abs/2611.02497)."
+- date: October 2026
+  type: award
+  text: "I was named one of 99 [<mark>Outstanding Reviewers</mark>](https://www.corl.org/program/outstanding-reviewers-and-acs) at CoRL 2026."
+- date: July 2026
+  type: award
+  text: "Awarded the <mark>Amazon Robotics Scholarship</mark> in support of my graduate research."
+- date: July 2025
+  type: paper
+  text: "[RoboEval](https://robo-eval.github.io) was accepted to ICRA 2026. It breaks down a manipulation task so we can see which steps a robot struggled with."
+- date: July 2025
+  type: paper
+  text: "[MolmoAct](https://molmo-act.github.io), our work on spatial reasoning for robot actions, was accepted to ICRA 2026."
+- date: June 2025
+  type: paper
+  text: "Our work [PointArena](https://pointarena.github.io), which evaluates pointing capabilities in vision language models, has been accepted."
+- date: April 2025
+  type: paper
+  text: "Our work [SAM2Act](https://sam2act.github.io), a memory-based robot policy that leverages the visual reasoning capabilities from sam2 augmented with a memory architecture, has been accepted to ICML."
+- date: January 2025
+  type: paper
+  text: "Our work [AHA](https://aha-vlm.github.io), a VLM for failure detection and reasoning in robot manipulation, has been accepted to ICLR."
+- date: September 2024
+  type: paper
+  text: "Our work [Manipulate-Anything](https://robot-ma.github.io), a method for automated data-collection and verification for robotic manipulation has been accepted to CoRL."
+- date: January 2024
+  type: role
+  text: "Started my internship at [Nvidia Seattle Robotics Lab](https://research.nvidia.com/labs/srl/)."
+- date: January 2024
+  type: role
+  text: "Started my 2-year term as the Chair of the [Student Activities Committee](https://www.ieee-ras.org/about-ras/governance/member-activities-board/student-activities-committee) for the Robotics and Automation Society (RAS)."
+- date: October 2023
+  type: paper
+  text: "Our work, [NEWTON](https://arxiv.org/abs/2310.07018), a dataset and benchmark to evaluate LLMs' physical reasoning capabilities, accepted at EMNLP 2023, see you in Singapore!"
+- date: September 2023
+  type: paper
+  text: "Our work, [AR2D2](https://arxiv.org/abs/2306.13818), an AR-based method for collecting robot demonstrations, accepted at CoRL 2023, see you in Atlanta!"
+- date: April 2023
+  type: award
+  text: "Awarded the [<mark>NSERC PGSD Fellowship</mark>](https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/bellandpostgrad-bellesuperieures_eng.asp) for my Graduate Studies"
+- date: March 2023
+  type: paper
+  text: "Our work, [MVTrans](https://arxiv.org/abs/2302.11683), a novel multi-task perception framework & photorealistic dataset, accepted at ICRA 2023"
+- date: September 2021
+  type: paper
+  text: "Our work, [TranspareNet](https://arxiv.org/abs/2110.00087), an encoder-decoder based depth estimation method and real-world data-collection and annotation pipeline, accepted at CoRL 2021 for Oral Presentation"

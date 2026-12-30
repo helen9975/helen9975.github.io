@@ -1,0 +1,56 @@
+- name: RoboCommons
+  topic: Evaluation
+  technical: RoboCommons compiles natural language behavior descriptions into executable tasks across multiple simulation frameworks. Verification checks that tasks can run. Comparing policy performance within task families exposes differences that an overall success rate can hide.
+  term: Task specification
+  definition: A description of what the robot starts with, what it should do, and how to check whether it succeeded.
+  image: robocommons.jpg
+  summary: Turning natural language descriptions into executable manipulation tasks
+  note: People can contribute new tests by describing a behavior they want a robot to perform. RoboCommons verifies the resulting tasks and adds them to a shared repository. Testing related tasks together reveals gaps in a policy’s capabilities that aggregate success rates can hide.
+- name: RoboColosseum
+  topic: Evaluation
+  technical: RoboColosseum uses a common policy interface and standardized protocols across distributed physical robots. Evaluation varies the embodiment, environment and task, and measures partial progress on unsuccessful trials.
+  term: Embodiment
+  definition: The physical form of a robot, including its sensors and the ways its joints and grippers can move.
+  image: robocolosseum.mp4
+  summary: Evaluating robot policies across real-world settings
+  note: Teams run the same evaluation protocol on robots in different environments. We measure how well policies transfer across robots and tasks, including how far they get on unsuccessful attempts.
+- name: RoboEval
+  topic: Evaluation
+  technical: A binary success metric maps every unsuccessful trajectory to the same value. Structured evaluation separates progress through intermediate steps, so policies with similar completion rates can have different failure profiles.
+  term: Policy
+  definition: A rule or learned model that maps what a robot observes and its current goal to the actions it takes.
+  image: roboeval.webp
+  summary: Measuring where a manipulation policy succeeds or fails
+  note: Two robots can both fail to stack a pair of cubes. One might miss the grasp, while the other lifts the cube but misaligns it during placement. RoboEval breaks the task into steps so we can distinguish these failures.
+- name: AHA
+  topic: Reasoning
+  technical: AHA treats failure detection and explanation as vision-language tasks. Given visual evidence from a manipulation attempt, the model assesses whether the action succeeded and describes the failure in natural language.
+  term: Vision-language model
+  definition: A model that processes images and language together. Here it uses visual observations to describe what went wrong.
+  image: aha.webp
+  summary: Detecting and explaining robot failures
+  note: AHA is a vision-language model that detects and explains failures in robot manipulation. Its explanations give people a way to inspect what went wrong during an attempt.
+- name: MolmoAct
+  topic: Reasoning
+  technical: MolmoAct uses intermediate spatial representations, including depth and predicted motion trajectories, to reason about how an action should unfold before generating robot controls.
+  term: Trajectory
+  definition: The sequence of positions a robot or part of a robot moves through over time.
+  image: molmo_act.webp
+  summary: Planning robot movements with spatial reasoning
+  note: Follow the colored paths from a camera view to a physical action. MolmoAct reasons about depth and motion before moving the arms.
+- name: SAM2Act
+  topic: Perception
+  technical: SAM2Act uses visual features and a memory architecture to condition a manipulation policy on past observations. This helps distinguish task states that look similar in the current frame but require different next actions.
+  term: Observation
+  definition: The information available to a robot at a particular moment, such as a camera image or the angles of its joints.
+  image: sam2act.webp
+  summary: Using visual memory for robot manipulation
+  note: Watch the gripper move between the drawers and the lamp. SAM2Act combines visual features with memory to use information from earlier in a task.
+- name: PointArena
+  topic: Perception
+  technical: PointArena evaluates multimodal grounding through language-guided pointing. Predicting an image location for a referring expression makes spatial errors measurable even when a text response sounds plausible.
+  term: Grounding
+  definition: Connecting words to their referents in a scene, such as locating the particular cup described by a person.
+  image: point_arena.webp
+  summary: Testing how precisely models can point to objects
+  note: Follow the green markers across crowded scenes. PointArena tests how precisely models can locate something described in words.

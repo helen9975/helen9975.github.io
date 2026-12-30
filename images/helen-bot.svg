@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Helen Wang’s robot</title>
+  <style>
+    .shell { fill: #c4ecff; stroke: #173951 }
+    @media (prefers-color-scheme: dark) {
+      .shell { fill: #8ddaff; stroke: #e0f5ff }
+    }
+  </style>
+  <path d="M16 11V6" stroke="#57819d" stroke-width="3"/>
+  <circle cx="16" cy="4" r="3.4" fill="#ff943d" stroke="#a34517" stroke-width="1.2"/>
+  <rect class="shell" x="1" y="16" width="30" height="8" rx="2" stroke-width="2"/>
+  <rect class="shell" x="4" y="10" width="24" height="20" rx="7" stroke-width="2"/>
+  <rect x="6" y="13" width="20" height="14" rx="5" fill="#122e43"/>
+  <path d="M12 20h8" stroke="#6ac7e3" stroke-width="2.5"/>
+  <path d="M12 17v6m8-6v6" stroke="#e2fcff" stroke-width="4" stroke-linecap="round"/>
+</svg>

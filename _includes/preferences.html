@@ -1,0 +1,30 @@
+<dialog id="preferences" aria-labelledby="preferences-title">
+  <div class="pref-header"><h2 id="preferences-title">Reading preferences</h2><button data-close>Done</button></div>
+  <label>Appearance
+    <select data-pref="theme"><option value="light">Light</option><option value="system">System</option><option value="dark">Dark</option></select>
+  </label>
+  <label>Text size
+    <select data-pref="size"><option value="100">100%</option><option value="110">110%</option><option value="125">125%</option><option value="150">150%</option></select>
+  </label>
+  <label>Extra line spacing<input type="checkbox" data-pref="spacious"></label>
+  <label>High contrast<input type="checkbox" data-pref="contrast"></label>
+  <label>Focus reading<input type="checkbox" data-pref="focus"></label>
+  <label>Motion
+    <select data-pref="motion"><option value="system">System</option><option value="reduced">Reduced</option><option value="off">Off</option></select>
+  </label>
+  <label>Project previews
+    <select data-pref="previews"><option value="auto">Autoplay</option><option value="manual">Manual</option></select>
+  </label>
+  <label>Robot companion
+    <select data-pref="robot"><option value="follow">Follow pointer</option><option value="stay">Stay</option><option value="hide">Hide</option></select>
+  </label>
+  <p id="motion-note">Focus reading hides the robot and previews. Reduced motion lets you start previews manually. Motion off pauses everything.</p>
+  <label>Single-key shortcuts<input type="checkbox" data-pref="shortcuts"></label>
+  <details>
+    <summary>Keyboard shortcuts</summary>
+    <p>Ctrl or ⌘ + K opens search. Escape closes a dialog.</p>
+    <p>With single-key shortcuts on, use D for theme, F for focus reading, M to pause or restore motion, / for search, R for research, P for publications, C for CV and ? for preferences.</p>
+  </details>
+  <button id="reset-prefs">Reset preferences</button>
+</dialog>
+<div id="feedback" role="status"></div>

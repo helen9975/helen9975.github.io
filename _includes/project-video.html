@@ -1,0 +1,6 @@
+{% assign stem = include.media | split: '.' | first %}
+{% assign folder = '/images/previews/' %}
+{% if include.media contains '.mp4' %}{% assign folder = '/images/' %}{% endif %}
+<video class="loop" muted loop playsinline preload="none" aria-label="{{ include.title | escape }} demonstration"
+  poster="{{ site.baseurl }}/images/previews/{{ stem }}.jpg"
+  data-src="{{ site.baseurl }}{{ folder }}{{ stem }}.mp4"></video>

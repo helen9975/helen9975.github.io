@@ -1,0 +1,5 @@
+Evaluation: [robocommons, robocolosseum, roboplayground, roboeval, pointarena, newton, aha]
+Reasoning: [newton, molmoact, aha]
+Perception: [transproteus, seeing-glass, mvtrans, pointarena, sam2act]
+Manipulation: [manipulate-anything, sam2act, molmoact, ar2d2, aha, roboeval, roboplayground, robocommons, robocolosseum]
+Architecture: [conet]

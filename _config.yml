@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yi Ru (Helen) Wang"
 title_separator          : "-"
 name                     : &name "Yi Ru (Helen) Wang"
-description              : &description "Ph.D. Student in Computer Science at the University of Washington Paul G. Allen School of Computer Science and Engineering. Working on perception, representation, and planning for robot manipulation."
+description              : &description "Ph.D. Student in Computer Science at the University of Washington Paul G. Allen School of Computer Science and Engineering. I study how human judgment shapes robot learning, from specifying manipulation tasks to evaluating and correcting robot behavior."
 url                      : https://helen9975.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "helen9975/helen9975.github.io"
@@ -81,14 +81,13 @@ analytics:
 # Site Author
 author:
   name             : "Yi Ru (Helen) Wang"
-  avatar           : "profile.jpg"
-  bio              : "Ph.D. Student in Computer Science at the University of Washington Paul G. Allen School of Computer Science and Engineering. Working on perception, representation, and planning for robot manipulation."
+  avatar           : "helen-wang.jpg"
+  bio              : "Ph.D. Student in Computer Science at the University of Washington Paul G. Allen School of Computer Science and Engineering. I study how human judgment shapes robot learning, from specifying manipulation tasks to evaluating and correcting robot behavior."
   location         : "Seattle, Washington"
   employer         :  University of Washington
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=OTL-u30AAAAJ&hl=en"
   email            : "yiruwang@cs.washington.edu"
-  researchgate     :  "https://www.researchgate.net/profile/Yi_Ru_Wang2"
   uri              :
   bitbucket        :
   codepen          :
@@ -123,6 +122,7 @@ include:
   - _pages
   - files
 exclude:
+  - IMG_013625.JPG
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
